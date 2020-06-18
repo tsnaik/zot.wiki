@@ -1,1 +1,2 @@
-Welcome to the zot wiki!
+Pages:
+- Zot CLI
